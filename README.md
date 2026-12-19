@@ -18,6 +18,8 @@ This part focuses on programming drone movements inside a simulated environment.
 - Completing 2–3 different missions.
 - Exploring drone navigation and movement logic.
 
+**Main File:** `Drone.ipynb`
+
 ### 2. Keyboard Control and OpenCV
 
 This part focuses on controlling the simulated drone using keyboard inputs.
@@ -35,7 +37,7 @@ This part focuses on controlling the simulated drone using keyboard inputs.
 - OpenCV
 - Drone Simulation
 - Keyboard Control
-
+- Jupyter Notebook
 
 ## Learning Outcomes
 
