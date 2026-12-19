@@ -1,52 +1,36 @@
-# PySimverse Drone Programming and Simulation
+# Drone Movement and Missions
 
-## Project Overview
+## Overview
 
-This project focuses on drone programming and simulation using PySimverse. I worked with a virtual drone in a simulated environment and developed programs to explore drone movement, navigation, and control.
+This folder contains my drone programming work using PySimverse. The main focus is to program and control drone movements inside a simulated environment.
 
-The project includes two main programming tasks: drone movement and mission execution, and keyboard-based drone control with snapshot capturing using OpenCV.
+I used Python in a Jupyter Notebook and completed 2–3 different missions to explore drone movement and navigation.
 
-## Project Components
+## Features
 
-### 1. Drone Movement and Missions
-
-This part focuses on programming drone movements inside a simulated environment.
-
-**Features:**
 - Programming drone movements using Python.
-- Controlling drone movements in the simulation.
-- Completing 2–3 different missions.
-- Exploring drone navigation and movement logic.
+- Controlling drone movement inside a simulated environment.
+- Implementing movement instructions.
+- Completing multiple drone missions.
+- Exploring basic drone navigation.
 
-**Main File:** `Drone.ipynb`
+## Main File
 
-### 2. Keyboard Control and OpenCV
+**`Drone.ipynb`**
 
-This part focuses on controlling the simulated drone using keyboard inputs.
-
-**Features:**
-- Keyboard-based drone movement.
-- Controlling the drone inside the environment.
-- Capturing snapshots at specific positions.
-- Using OpenCV for image capture.
+This Jupyter Notebook contains the drone programming code and mission implementations.
 
 ## Technologies Used
 
 - Python
 - PySimverse
-- OpenCV
-- Drone Simulation
-- Keyboard Control
 - Jupyter Notebook
 
 ## Learning Outcomes
 
-- Understanding drone movement programming.
-- Working with simulated environments.
-- Developing keyboard-based control systems.
-- Using OpenCV for snapshot capturing.
-- Applying Python programming in drone simulation.
+- Understanding basic drone movement programming.
+- Working with a simulated environment.
+- Practicing Python-based drone control.
+- Understanding how programmed instructions control drone movement.
 
-## Note
 
-This project was developed in a simulated environment for learning and programming purposes. It does not involve a physical drone.
